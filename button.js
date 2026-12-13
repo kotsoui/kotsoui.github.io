@@ -1,3 +1,4 @@
 document.getElementById("myButton").onclick = function() {
-    alert("Pordi");
+    alert("Webite made by kotsoui.
+          Oneko by: ");
 };
