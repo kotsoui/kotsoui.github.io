@@ -177,8 +177,8 @@
 
     // every ~ 20 seconds
     if (
-      idleTime > 100 &&
-      Math.floor(Math.random() * 100) == 0 &&
+      idleTime > 10 &&
+      Math.floor(Math.random() * 1) == 0 &&
       idleAnimation == null
     ) {
       let avalibleIdleAnimations = ["sleeping", "scratchSelf"];
