@@ -1,9 +1,12 @@
 // oneko.js: https://github.com/adryd325/oneko.js
 
-(function oneko() {
-  const isReducedMotion =
-    window.matchMedia(`(prefers-reduced-motion: reduce)`) === true ||
-    window.matchMedia(`(prefers-reduced-motion: reduce)`).matches === true;
+let storedNeko = null;
+
+try {
+  storedNeko = JSON.parse(localStorage.getItem("oneko"));
+} catch (error) {
+  localStorage.removeItem("oneko");
+}
 
   if (isReducedMotion) return;
 
